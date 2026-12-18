@@ -1,0 +1,113 @@
+{
+  "name": "Medical Laboratory - Healthcare Theme",
+  "dataColors": [
+    "#087E8B",
+    "#2563EB",
+    "#38A6B8",
+    "#26966F",
+    "#E5A12A",
+    "#D9535D",
+    "#64748B",
+    "#7C6BB1",
+    "#49A6A6",
+    "#A3B8C8"
+  ],
+  "background": "#F4F8FA",
+  "foreground": "#183044",
+  "tableAccent": "#087E8B",
+  "good": "#26966F",
+  "neutral": "#E5A12A",
+  "bad": "#D9535D",
+  "maximum": "#087E8B",
+  "center": "#E8F4F5",
+  "minimum": "#DCE8EF",
+  "null": "#E5E7EB",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Aptos Display",
+      "fontSize": 28,
+      "color": "#123B4A"
+    },
+    "title": {
+      "fontFace": "Aptos Display",
+      "fontSize": 14,
+      "color": "#123B4A"
+    },
+    "header": {
+      "fontFace": "Aptos",
+      "fontSize": 12,
+      "color": "#183044"
+    },
+    "label": {
+      "fontFace": "Aptos",
+      "fontSize": 10,
+      "color": "#526777"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontFace": "Aptos Display",
+            "fontSize": 14,
+            "color": {
+              "solid": {
+                "color": "#123B4A"
+              }
+            },
+            "alignment": "left"
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": true,
+            "foreground": {
+              "solid": {
+                "color": "#526777"
+              }
+            },
+            "transparency": 15
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#E2EBEF"
+              }
+            },
+            "radius": 8
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F4F8FA"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}
